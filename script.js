@@ -1,105 +1,15 @@
-// console.log("Hello world");
-// var num = 10;
-// console.log(num);
-// console.log(typeof(num));
-// num = false;
-// console.log(num);
-// console.log(typeof(num));
-// num = "Jitendra Chauhan";
-// console.log(num);
-// console.log(typeof(num));
-// num = null;
-// console.log(num);
-// console.log(typeof(num));
-// num = undefined;
-// console.log(num);
-// console.log(typeof(num));
+function calculateResult(){
+let n=document.getElementById("subjects").value;
 
-// const sym1 = Symbol(4)
-// console.log(sym1);
-// const sym2 = Symbol(4);
-// console.log(sym2);
-// if(sym1==sym2){
-// console.log("true");
-// }
-// else{
-// console.log("false") }
-// var a = 100; var b = 13; var c = 10; var linebreak = "<br>";
-// document.write("a + b + c = ");
-// result = a + b + c;
-// document.write(result);
-// document.write(linebreak);
-// document.write("a + b = ");
-// result = a + b;
-// document.write(result);
-// document.write(linebreak);
-// document.write("a - b = ");
-// result = a - b;
-// document.write(result);
-// document.write(linebreak);
-// document.write("a / b = ");
-// result = a / b;
-// document.write(result);
-// document.write(linebreak);
-// document.write("a % b = ");
-// result = a % b;
-// document.write(result);
-// document.write(linebreak);
-// var a = 10;
-// var b = 20;
-// var linebreak = "<br />";
-// document.write("(a == b) => ");
-// result = (a == b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("(a < b) => ");
-// result = (a < b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("(a > b) => ");
-// result = (a > b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("(a != b) => ");
-// result = (a != b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("(a >= b) => ");
-// result = (a >= b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("(a <= b) => ");
-// result = (a <= b);
-// document.write(result);
-// document.write(linebreak);
-// var a = 40;
-// var b = 20;
-// var linebreak = "<br />";
-// document.write("Value of a => (a = b) => ");
-// result = (a = b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("Value of a => (a += b) => ");
-// result = (a += b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("Value of a => (a -= b) => ");
-// result = (a -= b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("Value of a => (a *= b) => ");
-// result = (a *= b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("Value of a => (a /= b) => ");
-// result = (a /= b);
-// document.write(result);
-// document.write(linebreak);
-// document.write("Value of a => (a %= b) => ");
-// result = (a %= b);
-// document.write(result);
-// document.write(linebreak)
-for(let x=0;x<10;x++)
-  {
-    document.write(x + '<br />');
-  }
+let i;
+let total=0;
+for(i=0;i<n;i++)
+{
+let x=parseFloat(prompt("Enter the subject No."+(i+1)));
+total+=x;
+}
+let average=total/n;
+let grade;
+
+let r=document.getElementById("result").innerHTML="Total marks"+total+"<br/>"+
+}
